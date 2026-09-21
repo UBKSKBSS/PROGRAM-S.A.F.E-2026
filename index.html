@@ -173,69 +173,6 @@
         </div>
     </div>
 
-    <!-- APPOINTMENT / CONTACT MODAL -->
-    <div id="appointmentModal" class="fixed inset-0 bg-purple-950/40 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
-        <div class="glass-card max-w-lg w-full rounded-3xl p-6 sm:p-8 shadow-2xl relative border border-purple-200 animate-subtle">
-            <button 
-                onclick="closeModal('appointmentModal')"
-                class="absolute top-5 right-5 text-gray-400 hover:text-purple-700 text-xl w-8 h-8 flex items-center justify-center rounded-full hover:bg-purple-100 transition"
-            >
-                <i class="fa-solid fa-xmark"></i>
-            </button>
-
-            <div class="flex items-center gap-3 mb-4">
-                <div class="w-10 h-10 rounded-2xl bg-purple-100 flex items-center justify-center text-purple-600 text-lg font-bold">
-                    <i class="fa-solid fa-comments"></i>
-                </div>
-                <div>
-                    <h3 class="font-extrabold text-lg sm:text-xl text-purple-950">Borang Pertanyaan / Temujanji</h3>
-                    <p class="text-xs text-purple-600">Unit Bimbingan dan Kaunseling SKBSS</p>
-                </div>
-            </div>
-
-            <form id="appointmentForm" onsubmit="handleAppointmentSubmit(event)" class="space-y-4">
-                <div>
-                    <label class="block text-xs font-bold text-purple-900 uppercase tracking-wider mb-1">Nama Penuh</label>
-                    <input type="text" required placeholder="Cth: Ahmad bin Zulkifli" class="w-full px-4 py-2.5 rounded-xl border border-purple-200 focus:outline-none focus:ring-2 focus:ring-purple-500 bg-white/80 text-sm">
-                </div>
-
-                <div class="grid grid-cols-2 gap-3">
-                    <div>
-                        <label class="block text-xs font-bold text-purple-900 uppercase tracking-wider mb-1">Kategori</label>
-                        <select class="w-full px-3 py-2.5 rounded-xl border border-purple-200 focus:outline-none focus:ring-2 focus:ring-purple-500 bg-white/80 text-sm">
-                            <option>Murid</option>
-                            <option>Ibu Bapa / Penjaga</option>
-                            <option>Guru</option>
-                        </select>
-                    </div>
-                    <div>
-                        <label class="block text-xs font-bold text-purple-900 uppercase tracking-wider mb-1">Tahun / Kelas</label>
-                        <input type="text" placeholder="Cth: 4 Gemilang" class="w-full px-4 py-2.5 rounded-xl border border-purple-200 focus:outline-none focus:ring-2 focus:ring-purple-500 bg-white/80 text-sm">
-                    </div>
-                </div>
-
-                <div>
-                    <label class="block text-xs font-bold text-purple-900 uppercase tracking-wider mb-1">Nombor Telefon (WhatsApp)</label>
-                    <input type="tel" required placeholder="Cth: 0123456789" class="w-full px-4 py-2.5 rounded-xl border border-purple-200 focus:outline-none focus:ring-2 focus:ring-purple-500 bg-white/80 text-sm">
-                </div>
-
-                <div>
-                    <label class="block text-xs font-bold text-purple-900 uppercase tracking-wider mb-1">Tujuan / Mesej Ringkas</label>
-                    <textarea rows="3" required placeholder="Nyatakan perkara yang ingin dibincangkan..." class="w-full px-4 py-2.5 rounded-xl border border-purple-200 focus:outline-none focus:ring-2 focus:ring-purple-500 bg-white/80 text-sm"></textarea>
-                </div>
-
-                <div class="pt-2 flex gap-3">
-                    <button type="submit" class="flex-1 py-3 bg-purple-600 hover:bg-purple-700 text-white font-bold text-sm rounded-xl shadow-md transition flex items-center justify-center gap-2">
-                        <i class="fa-solid fa-paper-plane"></i> Hantar Mesej
-                    </button>
-                    <button type="button" onclick="closeModal('appointmentModal')" class="px-4 py-3 bg-gray-200 hover:bg-gray-300 text-gray-700 font-bold text-sm rounded-xl transition">
-                        Batal
-                    </button>
-                </div>
-            </form>
-        </div>
-    </div>
-
     <!-- FOOTER -->
     <footer class="mt-auto border-t border-purple-200/50 bg-gradient-to-r from-purple-800 via-purple-900 to-indigo-900 text-white">
         <div class="max-w-6xl mx-auto px-4 py-8 sm:py-10 text-center">
@@ -268,8 +205,8 @@
             },
             1: {
                 title: "Tahun 1",
-                src: "https://drive.google.com/thumbnail?id=1ddLq9xprNEPklaqbjxh6HMYilOvxWjWk&sz=w2000",
-                driveUrl: "https://drive.google.com/file/d/1ddLq9xprNEPklaqbjxh6HMYilOvxWjWk/view?usp=sharing",
+                src: "https://drive.google.com/thumbnail?id=1TM1U-BOGkTHLh597Gi8i4AnRKWCpGCIy&sz=w2000",
+                driveUrl: "https://drive.google.com/file/d/1TM1U-BOGkTHLh597Gi8i4AnRKWCpGCIy/view?usp=sharing",
                 icon: "🌱",
                 details: {
                     type: "classroom",
@@ -279,8 +216,8 @@
             },
             2: {
                 title: "Tahun 2",
-                src: "https://drive.google.com/thumbnail?id=1qwQZZCAQXzUmiPd8Ing-nngtXNHhM6k4&sz=w2000",
-                driveUrl: "https://drive.google.com/file/d/1qwQZZCAQXzUmiPd8Ing-nngtXNHhM6k4/view?usp=sharing",
+                src: "https://drive.google.com/thumbnail?id=1TM1U-BOGkTHLh597Gi8i4AnRKWCpGCIy&sz=w2000",
+                driveUrl: "https://drive.google.com/file/d/1TM1U-BOGkTHLh597Gi8i4AnRKWCpGCIy/view?usp=sharing",
                 icon: "🌸",
                 details: {
                     type: "classroom",
@@ -705,7 +642,6 @@
                     history.pushState({ page: 'home' }, '', window.location.pathname || '');
                 }
             } catch (e) {
-                // Ignore SecurityError when running inside sandboxed blob URLs or restricted iframes
                 console.warn('History pushState disabled due to iframe sandbox restrictions:', e);
             }
 
@@ -764,19 +700,8 @@
             modal.classList.remove('hidden');
         }
 
-        function openModal(modalId) {
-            document.getElementById(modalId).classList.remove('hidden');
-        }
-
         function closeModal(modalId) {
             document.getElementById(modalId).classList.add('hidden');
-        }
-
-        function handleAppointmentSubmit(event) {
-            event.preventDefault();
-            alert("Mesej / Permohonan Temujanji anda telah berjaya dihantar kepada Unit Bimbingan dan Kaunseling. Pihak kaunselor akan menghubungi anda segera.");
-            closeModal('appointmentModal');
-            event.target.reset();
         }
 
         /* ==================================================
